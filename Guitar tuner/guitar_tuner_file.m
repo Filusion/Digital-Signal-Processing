@@ -1,5 +1,5 @@
 disp("Guitar tuner (recorded file mode)");
-folderPath = "C:\Users\User\Desktop\Fakultet\Vtora\Semestar2\DPS\seminarska1\9.Guitar_tuner_data\guitar_bad\";
+folderPath = "Enter path";
 
 while 1
     fileName = input("Enter audio filename (e.g., A2_01.wav): ", 's');
